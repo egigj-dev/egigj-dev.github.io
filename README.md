@@ -22,8 +22,8 @@ My interests move between **NLP and retrieval**, **recommendation and predictive
 
 | Project | What it's about |
 | :-- | :-- |
-| [albanian-banking-assistant](https://github.com/egigj-dev/albanian-banking-assistant) | An Albanian-language assistant for banking regulations and bank rates. Rates come from structured tables, and every generated sentence is checked against its sources. |
-| [TiranaTips](https://github.com/egigj-dev/TiranaTips) | A multilingual guide to Tirana: hybrid search over Qdrant, cross-encoder reranking, and streamed answers from a FastAPI app. Built with collaborators. |
+| [BoABot](https://github.com/egigj-dev/BoABot) | An Albanian-language assistant for banking regulations and bank rates. Rates come from structured tables, and every generated sentence is checked against its sources. |
+| [jagent](https://github.com/egigj-dev/jagent) | A personal job-search pipeline with a LangGraph agent that scores fit and drafts cover letters. A person approves every draft, and it is tested against prompt-injection postings. |
 | [real-estate](https://github.com/egigj-dev/real-estate) | A property-listing app for Tirana, using XGBoost price estimates and comparable listings to help put asking prices in context. Built with collaborators; my commits focus on the FastAPI backend. |
 | [ML blog](https://egigj-dev.github.io/my-blog/) ([source](https://github.com/egigj-dev/my-blog)) | Interactive articles on deep learning fundamentals. |
 | [credit-risk-platform](https://github.com/egigj-dev/credit-risk-platform) | Default-probability and early-warning scoring, next-best offers, an API, and a dashboard. A deterministic demo runs on generated clients with no database. |
@@ -49,11 +49,10 @@ I care about good problem definitions, sensible metrics, understanding failure m
 
 ### Portfolio content maintenance
 
-The site links to public repositories and to the published blog at <https://egigj-dev.github.io/my-blog/>. Check that a repository is public before linking it; `notebooks` is private, so it isn't featured.
+The site links to public repositories and to the published blog at <https://egigj-dev.github.io/my-blog/>. Check that a repository is public before linking it; `notebooks` is private, so it isn't featured. TiranaTips is private for now, so it isn't featured either.
 
 Before adding more detailed claims, verify:
 
-- **TiranaTips:** supported languages and evaluation evidence. The default branch lags `mvp-hardening`.
 - **real-estate:** evaluation dataset, split, baseline, and measured prediction errors.
 - **credit-risk-platform:** model metrics. The demo uses generated clients, so it says nothing about model quality.
 - **All projects:** personal contribution and project status, before adding role or maturity labels.
